@@ -1,12 +1,12 @@
-Welcome to the CS3700-ComputerNetworks wiki!
+# Project Snapshots
 
-**Email - Protocol**
+### Email Protocol
 
 _TCPEmailClient, TCPMultiThreadEmail, TCPMultiServer_
 
 These java files can be used to create a mock email protocol. Running TCPEmailClient while the TCPMultiServer is running with TCPMultiThreadEmail in the same directory on another machine will allow the user to send an email through the server. The server thread will also be able to receive commands such as "HELO", "MAIL FROM", "RCPT TO", and "DATA" 
 
-**HTTP - Protocol**
+### HTTP Protocol
 
 _TCPMultiServer, TCPClientHTTP_Protocol, TCPMultiThreadHTTP_Protocol_
 
